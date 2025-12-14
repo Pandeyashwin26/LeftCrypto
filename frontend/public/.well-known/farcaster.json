@@ -1,0 +1,33 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "baseBuilder": {
+    "allowedAddresses": [""]
+  },
+  "miniapp": {
+    "version": "1",
+    "name": "Token2049",
+    "homeUrl": "",
+    "iconUrl": "/logos/celo.png",
+    "splashImageUrl": "/landingpage.png",
+    "splashBackgroundColor": "#000000",
+    "subtitle": "Token2049 Mini App",
+    "description": "A decentralized application for managing tokens and transactions on the Celo network.",
+    "screenshotUrls": [
+      "/desktop view.png",
+      "/mobile view.png",
+      "/mobile landing.png"
+    ],
+    "primaryCategory": "finance",
+    "tags": ["celo", "defi", "token", "wallet"],
+    "heroImageUrl": "/landingpage.png",
+    "tagline": "Manage your tokens seamlessly",
+    "ogTitle": "Token2049 Mini App",
+    "ogDescription": "Manage your tokens and transactions on the Celo network",
+    "ogImageUrl": "/landingpage.png",
+    "noindex": true
+  }
+}
